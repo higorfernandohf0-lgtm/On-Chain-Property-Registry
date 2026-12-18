@@ -2,6 +2,8 @@
 
 A security-focused, production-oriented smart contract architecture for registering property records and transferring registry ownership on Ethereum.
 
+🔗 **Live demo:** https://on-chain-property-registry-frontend.vercel.app
+
 Built with **Solidity, Foundry, OpenZeppelin, IPFS, fuzz testing, invariant testing, CI/CD, and a verified Sepolia deployment**.
 
 > This project demonstrates an on-chain registry architecture. It does not establish or transfer legally recognized ownership of physical real estate without appropriate legal, institutional, and/or oracle integrations.
