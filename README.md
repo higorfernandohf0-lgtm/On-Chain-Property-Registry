@@ -262,6 +262,12 @@ Current test suite:
 0 failed
 0 skipped
 ```
+## Static Analysis (Slither)
+
+Slither was run on the `PropertyRegistry` contract using the Foundry framework, excluding dependencies (`lib`), tests (`test`), and scripts (`script`).
+
+```bash
+slither . --compile-force-framework foundry --filter-paths "lib|test|script"
 
 ### Unit Testing
 
