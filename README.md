@@ -262,12 +262,16 @@ Current test suite:
 0 failed
 0 skipped
 ```
+
 ## Static Analysis (Slither)
 
 Slither was run on the `PropertyRegistry` contract using the Foundry framework, excluding dependencies (`lib`), tests (`test`), and scripts (`script`).
 
 ```bash
 slither . --compile-force-framework foundry --filter-paths "lib|test|script"
+```
+
+Result: **1 informational finding** (naming convention for `DEPLOYMENT_CHAIN_ID`). No high, medium, or low severity issues were detected.
 
 ### Unit Testing
 
@@ -822,7 +826,6 @@ Potential future extensions include:
 - Oracle integrations
 - Institutional registry adapters
 - Additional stateful invariants
-- Static analysis with Slither
 - Automated security checks in CI
 - Deployment manifests
 - Additional testnet demonstrations
